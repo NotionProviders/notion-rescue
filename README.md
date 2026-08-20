@@ -1,6 +1,6 @@
 # Notion Rescue Landing Page
 
-Landing page for the **Notion Rescue** service — a fixed-scope, 4-week Notion workspace cleanup, reorganization, and optimization engagement by [Notion Providers](https://www.notionproviders.com).
+Landing page for the **Notion Rescue** service — a fixed-scope, 4-6 week Notion workspace cleanup, reorganization, and optimization engagement by [Notion Providers](https://www.notionproviders.com).
 
 ## Tech Stack
 

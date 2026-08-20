@@ -10,7 +10,7 @@
             "@@id": "{{ config('app.url') }}/#website",
             "url": "{{ config('app.url') }}",
             "name": "Notion Rescue",
-            "description": "Fixed-scope, 4-week Notion workspace cleanup, reorganization, and optimization service by Notion Providers.",
+            "description": "Fixed-scope, 4-6 week Notion workspace cleanup, reorganization, and optimization service by Notion Providers.",
             "publisher": { "@@id": "{{ config('app.url') }}/#organization" }
         },
         {
@@ -31,7 +31,7 @@
             "@@type": "Service",
             "@@id": "{{ config('app.url') }}/#service",
             "name": "Notion Rescue",
-            "description": "A fixed-scope, 4-week Notion workspace cleanup, reorganization, and optimization engagement. Includes full workspace audit, database consolidation, personal dashboards, team access setup, and consulting calls.",
+            "description": "A fixed-scope, 4-6 week Notion workspace cleanup, reorganization, and optimization engagement. Includes full workspace audit, database consolidation, personal dashboards, team access setup, and consulting calls.",
             "provider": { "@@id": "{{ config('app.url') }}/#organization" },
             "serviceType": "Notion Workspace Optimization",
             "areaServed": "Worldwide",
@@ -43,7 +43,7 @@
                         "@@type": "Offer",
                         "itemOffered": {
                             "@@type": "Service",
-                            "name": "Notion Rescue — 4-Week Workspace Cleanup"
+                            "name": "Notion Rescue 4-6 Week Workspace Cleanup"
                         }
                     }
                 ]
@@ -53,10 +53,10 @@
             "@@type": "WebPage",
             "@@id": "{{ url()->current() }}/#webpage",
             "url": "{{ url()->current() }}",
-            "name": "Notion Rescue — 4-Week Workspace Cleanup & Optimization | Notion Providers",
+            "name": "Notion Rescue 4-6 Week Workspace Cleanup & Optimization | Notion Providers",
             "isPartOf": { "@@id": "{{ config('app.url') }}/#website" },
             "about": { "@@id": "{{ config('app.url') }}/#service" },
-            "description": "Notion Rescue is a fixed-scope, 4-week Notion workspace cleanup, reorganization, and optimization service. Hands-on expert help to get your workspace working again.",
+            "description": "Notion Rescue is a fixed-scope, 4-6 week Notion workspace cleanup, reorganization, and optimization service. Hands-on expert help to get your workspace working again.",
             "breadcrumb": { "@@id": "{{ url()->current() }}/#breadcrumb" }
         },
         {
@@ -128,7 +128,7 @@
             <div class="animate-fade-in-up">
                 <span class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-primary-500/15 text-primary-400 text-xs font-semibold mb-8 border border-primary-500/25">
                     <span class="w-1.5 h-1.5 rounded-full bg-primary-500 animate-pulse"></span>
-                    Limited Availability &mdash; Fixed-Scope, 4-Week Engagement
+                    Limited Availability &mdash; Fixed-Scope, 4-6 Week Engagement
                 </span>
             </div>
 
@@ -141,7 +141,7 @@
             <p class="animate-fade-in-up delay-200 text-lg md:text-xl text-white/70 max-w-2xl mx-auto mb-10 leading-relaxed">
                 Pages pile up, databases duplicate, and nobody can find anything.
                 <span class="font-semibold text-primary-400">Notion Rescue</span>
-                is a 4-week engagement that cleans up and optimizes your existing workspace with a focused rescue plan and actionable support.
+                is a 4-6 week engagement that cleans up and optimizes your existing workspace with a focused rescue plan and actionable support.
             </p>
 
             <div class="animate-fade-in-up delay-300 flex flex-col sm:flex-row gap-4 justify-center">
@@ -157,7 +157,7 @@
 
         <div class="animate-fade-in-up delay-500 mt-20 grid grid-cols-2 md:grid-cols-4 gap-6 md:gap-8 max-w-3xl mx-auto">
             <div class="text-center">
-                <div class="text-2xl md:text-3xl font-extrabold text-primary-500">4 Weeks</div>
+                <div class="text-2xl md:text-3xl font-extrabold text-primary-500">4-6 Weeks</div>
                 <div class="text-xs md:text-sm text-white/50 mt-1 font-medium">Fixed Timeline</div>
             </div>
             <div class="text-center">
@@ -231,10 +231,10 @@
             <div>
                 <h2 class="text-3xl md:text-[2.25rem] lg:text-[2.75rem] font-extrabold tracking-normal !leading-[1.25] mb-6">
                     <span class="text-primary-500">Notion Rescue:</span><br>
-                    <span class="text-white">A Complete Workspace Turnaround&nbsp;in&nbsp;4&nbsp;Weeks</span>
+                    <span class="text-white">A Complete Workspace Turnaround&nbsp;in&nbsp;4-6&nbsp;Weeks</span>
                 </h2>
                 <p class="text-white/70 text-lg leading-relaxed mb-8">
-                    Notion Rescue combines hands-on backend work with structured consulting over four weeks. We audit your current setup, reorganize your content, build personal dashboards, set up collaboration-ready access, and fine-tune every detail based on real feedback.
+                    Notion Rescue combines hands-on backend work with structured consulting over 4-6 weeks. We audit your current setup, reorganize your content, build personal dashboards, set up collaboration-ready access, and fine-tune every detail based on real feedback.
                 </p>
                 <p class="text-white/70 text-lg leading-relaxed">
                     The scope is defined upfront so you know exactly what to expect from start to finish. No open-ended timelines. No vague deliverables. This is a workspace cleanup and optimization &mdash; not a full team implementation. 
@@ -287,7 +287,7 @@
                 The Process
             </span>
             <h2 class="text-3xl md:text-5xl font-extrabold tracking-normal !leading-[1.25] mb-6 text-white">
-                4 Weeks to a Workspace<br>
+                4-6 Weeks to a Workspace<br>
                 <span class="text-primary-500">That Feels Renewed</span>
             </h2>
             <p class="text-white/60 max-w-2xl mx-auto text-lg">
@@ -320,7 +320,7 @@
                         'color' => 'from-primary-400/25 to-primary-600/10',
                     ],
                     [
-                        'week' => '4',
+                        'week' => '4-6',
                         'title' => 'Refine with Feedback',
                         'subtitle' => 'Polish & Deliver',
                         'desc' => 'We review the full workspace with you, adjust layouts and configurations based on feedback, finalize user access, and deliver everything through your dedicated client portal.',
@@ -401,7 +401,7 @@
                         ]
                     ],
                     [
-                        'week' => 'Week 4',
+                        'week' => 'Weeks 4-6',
                         'title' => 'Refine with Feedback',
                         'items' => [
                             'Full workspace review with the client',
@@ -647,7 +647,7 @@
                 Our <span class="text-primary-500">Scope Guarantee</span>
             </h2>
             <p class="text-white/70 text-lg leading-relaxed max-w-2xl mx-auto mb-4">
-                We commit to delivering a cleaner, more functional workspace by the end of four weeks. If the agreed scope is not completed, we will continue working until it is fulfilled at no additional cost.
+                We commit to delivering a cleaner, more functional workspace by the end of 4-6 weeks. If the agreed scope is not completed, we will continue working until it is fulfilled at no additional cost.
             </p>
             <p class="text-white/70 text-lg leading-relaxed max-w-2xl mx-auto">
                 All deliverables are documented and accessible through your client portal.

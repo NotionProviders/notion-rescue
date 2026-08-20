@@ -7,8 +7,8 @@
     <meta name="csrf-token" content="{{ csrf_token() }}">
 
     {{-- SEO: Title and Description --}}
-    <title>@yield('title', 'Notion Rescue — 4-Week Workspace Cleanup & Optimization | Notion Providers')</title>
-    <meta name="description" content="@yield('meta_description', 'Notion Rescue is a fixed-scope, 4-week Notion workspace cleanup, reorganization, and optimization service. Hands-on expert help to get your workspace working again. By Notion Providers.')">
+    <title>@yield('title', 'Notion Rescue 4-6 Week Workspace Cleanup & Optimization | Notion Providers')</title>
+    <meta name="description" content="@yield('meta_description', 'Notion Rescue is a fixed-scope, 4-6 week Notion workspace cleanup, reorganization, and optimization service. Hands-on expert help to get your workspace working again. By Notion Providers.')">
     <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
     <meta name="author" content="Notion Providers">
 
@@ -17,8 +17,8 @@
 
     {{-- SEO: Open Graph --}}
     <meta property="og:type" content="website">
-    <meta property="og:title" content="@yield('og_title', 'Notion Rescue — 4-Week Workspace Cleanup & Optimization')">
-    <meta property="og:description" content="@yield('og_description', 'Fixed-scope, 4-week Notion workspace cleanup, reorganization, and optimization. Hands-on expert help by certified Notion consultants.')">
+    <meta property="og:title" content="@yield('og_title', 'Notion Rescue 4-6 Week Workspace Cleanup & Optimization')">
+    <meta property="og:description" content="@yield('og_description', 'Fixed-scope, 4-6 week Notion workspace cleanup, reorganization, and optimization. Hands-on expert help by certified Notion consultants.')">
     <meta property="og:url" content="{{ url()->current() }}">
     <meta property="og:site_name" content="Notion Providers">
     <meta property="og:locale" content="en_US">
@@ -27,8 +27,8 @@
 
     {{-- SEO: Twitter Card --}}
     <meta name="twitter:card" content="summary">
-    <meta name="twitter:title" content="@yield('og_title', 'Notion Rescue — 4-Week Workspace Cleanup & Optimization')">
-    <meta name="twitter:description" content="@yield('og_description', 'Fixed-scope, 4-week Notion workspace cleanup, reorganization, and optimization. Hands-on expert help by certified Notion consultants.')">
+    <meta name="twitter:title" content="@yield('og_title', 'Notion Rescue 4-6 Week Workspace Cleanup & Optimization')">
+    <meta name="twitter:description" content="@yield('og_description', 'Fixed-scope, 4-6 week Notion workspace cleanup, reorganization, and optimization. Hands-on expert help by certified Notion consultants.')">
     <meta name="twitter:image" content="{{ asset('images/NP-wide-3x-close.png') }}">
 
     {{-- Favicons --}}
