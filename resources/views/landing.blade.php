@@ -291,7 +291,7 @@
                 <span class="text-primary-500">That Feels Renewed</span>
             </h2>
             <p class="text-white/60 max-w-2xl mx-auto text-lg">
-                A structured, week-by-week approach that gets results without disrupting your workflow.
+                This is the ideal format for most rescues. A structured cadence that gets results without disrupting your workflow.
             </p>
         </div>
 
@@ -306,21 +306,21 @@
                         'color' => 'from-primary-500/20 to-primary-700/10',
                     ],
                     [
-                        'week' => '2',
+                        'week' => '2-3',
                         'title' => 'Reorganize & Tune Up',
                         'subtitle' => 'Clean & Restructure',
                         'desc' => 'With findings confirmed, we consolidate databases, restructure page hierarchy, set up breadcrumb-friendly navigation, archive unused content, and begin building hub pages with filtered views.',
                         'color' => 'from-primary-500/25 to-primary-600/10',
                     ],
                     [
-                        'week' => '3',
+                        'week' => '4-5',
                         'title' => 'Tweak & Optimize',
                         'subtitle' => 'Dashboards & Access',
                         'desc' => 'Personal dashboards are built for primary users. We set up team spaces and role-based views, refine database properties, configure collaboration-ready access, and integrate your knowledge base structure.',
                         'color' => 'from-primary-400/25 to-primary-600/10',
                     ],
                     [
-                        'week' => '4-6',
+                        'week' => '6',
                         'title' => 'Refine with Feedback',
                         'subtitle' => 'Polish & Deliver',
                         'desc' => 'We review the full workspace with you, adjust layouts and configurations based on feedback, finalize user access, and deliver everything through your dedicated client portal.',
@@ -332,8 +332,8 @@
             @foreach($weeks as $week)
                 <div class="relative p-8 rounded-sm bg-surface-800 border border-surface-700 hover:border-primary-500/30 transition-all duration-300 flex flex-col">
                     <div class="absolute top-0 left-0 right-0 h-1 rounded-t-sm bg-gradient-to-r {{ $week['color'] }}"></div>
-                    <div class="w-12 h-12 rounded-sm bg-gradient-to-br {{ $week['color'] }} flex items-center justify-center mb-5">
-                        <span class="text-primary-400 font-extrabold text-lg">{{ $week['week'] }}</span>
+                    <div class="min-w-12 h-12 px-2 rounded-sm bg-gradient-to-br {{ $week['color'] }} flex items-center justify-center mb-5">
+                        <span class="text-primary-400 font-extrabold text-lg whitespace-nowrap">{{ $week['week'] }}</span>
                     </div>
                     <h3 class="text-lg font-bold mb-1 text-white">{{ $week['title'] }}</h3>
                     <p class="text-primary-400 text-xs font-semibold mb-3 uppercase tracking-wider">{{ $week['subtitle'] }}</p>
@@ -358,7 +358,7 @@
                 Everything That's <span class="text-primary-500">Included</span>
             </h2>
             <p class="text-white/60 max-w-2xl mx-auto text-lg">
-                Here's exactly what happens each week so there are zero surprises.
+                This is the ideal format for most rescues. The phases stay the same even if the timeline flexes a bit.
             </p>
         </div>
 
@@ -378,7 +378,7 @@
                         ]
                     ],
                     [
-                        'week' => 'Week 2',
+                        'week' => 'Weeks 2-3',
                         'title' => 'Reorganize & Tune Up',
                         'items' => [
                             'Alignment call to review findings and confirm priorities',
@@ -390,7 +390,7 @@
                         ]
                     ],
                     [
-                        'week' => 'Week 3',
+                        'week' => 'Weeks 4-5',
                         'title' => 'Tweak & Optimize',
                         'items' => [
                             'Personal dashboards for primary users',
@@ -401,7 +401,7 @@
                         ]
                     ],
                     [
-                        'week' => 'Weeks 4-6',
+                        'week' => 'Week 6',
                         'title' => 'Refine with Feedback',
                         'items' => [
                             'Full workspace review with the client',
