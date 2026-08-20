@@ -155,21 +155,21 @@
             </div>
         </div>
 
-        <div class="animate-fade-in-up delay-500 mt-20 grid grid-cols-2 md:grid-cols-4 gap-6 md:gap-8 max-w-3xl mx-auto">
+        <div class="animate-fade-in-up delay-500 mt-20 grid grid-cols-2 md:grid-cols-4 gap-8 md:gap-4 lg:gap-8 max-w-5xl mx-auto">
             <div class="text-center">
-                <div class="text-2xl md:text-3xl font-extrabold text-primary-500">4-6 Weeks</div>
+                <div class="text-xl sm:text-2xl lg:text-3xl font-extrabold text-primary-500 whitespace-nowrap">4-6 Weeks</div>
                 <div class="text-xs md:text-sm text-white/50 mt-1 font-medium">Fixed Timeline</div>
             </div>
             <div class="text-center">
-                <div class="text-2xl md:text-3xl font-extrabold text-primary-500">100%</div>
+                <div class="text-xl sm:text-2xl lg:text-3xl font-extrabold text-primary-500 whitespace-nowrap">100%</div>
                 <div class="text-xs md:text-sm text-white/50 mt-1 font-medium">Scope Guaranteed</div>
             </div>
             <div class="text-center">
-                <div class="text-2xl md:text-3xl font-extrabold text-primary-500">Hands-On</div>
+                <div class="text-xl sm:text-2xl lg:text-3xl font-extrabold text-primary-500 whitespace-nowrap">Hands-On</div>
                 <div class="text-xs md:text-sm text-white/50 mt-1 font-medium">Expert Execution</div>
             </div>
             <div class="text-center">
-                <div class="text-2xl md:text-3xl font-extrabold text-primary-500">Certified</div>
+                <div class="text-xl sm:text-2xl lg:text-3xl font-extrabold text-primary-500 whitespace-nowrap">Certified</div>
                 <div class="text-xs md:text-sm text-white/50 mt-1 font-medium">Notion Consultants</div>
             </div>
         </div>
@@ -186,8 +186,8 @@
                 Sound Familiar?
             </span>
             <h2 class="text-3xl md:text-5xl font-extrabold tracking-normal !leading-[1.25] mb-6 text-white">
-                Your Workspace Started Great.<br>
-                <span class="text-primary-500">Then It Didn't.</span>
+                Most Workspaces Started Great.<br>
+                <span class="text-primary-500">Then They Didn't.</span>
             </h2>
             <p class="text-white/60 max-w-2xl mx-auto text-lg">
                 Most Notion workspaces start with good intentions but lose structure over time. Here's what goes wrong.
