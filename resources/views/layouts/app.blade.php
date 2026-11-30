@@ -148,12 +148,22 @@
     @stack('structured_data')
 
     {{-- Google Analytics --}}
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-51W5RR4G65"></script>
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-LTB4L7RLB3"></script>
     <script>
         window.dataLayer = window.dataLayer || [];
         function gtag(){dataLayer.push(arguments);}
         gtag('js', new Date());
-        gtag('config', 'G-51W5RR4G65');
+        gtag('config', 'G-LTB4L7RLB3');
+
+        // book_click: any link to the Calendly booking page.
+        document.addEventListener('click', function (e) {
+            var a = e.target.closest && e.target.closest('a[href*="calendly.com"]');
+            if (!a) return;
+            gtag('event', 'book_click', {
+                link_text: (a.textContent || '').trim().slice(0, 60),
+                link_url: a.getAttribute('href')
+            });
+        });
     </script>
 
     @yield('head')
